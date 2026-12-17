@@ -21,8 +21,9 @@ Marketing technologist turned AI operations builder, based in St. Petersburg, FL
 |---|---|
 | [repo-radar](https://github.com/Rlwilliams17/repo-radar) | Watches public GitHub repos and alerts only on changes worth acting on. Stdlib Python, Actions, Airtable, Slack, 19 offline tests |
 | [paper-trading-lab](https://github.com/Rlwilliams17/paper-trading-lab) | Intraday setup scanner and paper-trading engine with lookahead guards, logged rejections and a hard order guard. 207 offline tests |
+| [research-lab](https://github.com/Rlwilliams17/research-lab) | Hourly catalyst watch across free data sources, with a sports prop model, skeptical AI review and a fail-closed AI spend governor. 107 offline tests |
 
-More systems in the same pattern (a research lab and security audits) are being cleaned up for public release.
+More systems in the same pattern, like security audits, are being cleaned up for public release.
 
 ### Elsewhere
 
