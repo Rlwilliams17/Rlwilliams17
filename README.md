@@ -1,6 +1,6 @@
 ### Hi, I'm Ryan 👋
 
-Marketing technologist turned AI operations builder, based in St. Petersburg, FL. I design small, reliable automations that run on their own and only ask for a human when a decision actually matters.
+Marketing technologist turned AI operations builder, working remote. I design small, reliable automations that run on their own and only ask for a human when a decision actually matters.
 
 **What I work on**
 
